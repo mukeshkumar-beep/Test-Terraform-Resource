@@ -1,6 +1,10 @@
 rgs = {
   
   rg2 = {
+    name     = "rg-chor-prod"
+    location = "centralindia"
+  }
+  rg2 = {
     name     = "rg-chor-prod1"
     location = "centralindia"
   }
